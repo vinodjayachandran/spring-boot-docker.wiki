@@ -1,4 +1,6 @@
 ## Maven Build the code :
   mvn install
-## Run the Spring Boot application locally for verification (http://localhost:8080):
+## Run the Spring Boot application :
   java -jar target/spring-boot-docker-0.1.0.jar
+## Verification :
+  http://localhost:8080
