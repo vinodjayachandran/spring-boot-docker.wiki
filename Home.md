@@ -8,18 +8,42 @@
 
 1. [Docker Build](https://docs.docker.com/engine/reference/commandline/build/#tag-an-image--t)
   
-  `docker build -t {Docker_Hub_Username}/{Docker_Hub_RepoName}:{Tag} .`
+`docker build -t {Docker_Hub_Username}/{Docker_Hub_RepoName}:{Tag} .`
   
-  **Example** : `docker build -t vinodjayachandran/spring-boot-docker:1.0 . `
+**Example** : `docker build -t vinodjayachandran/spring-boot-docker:1.0 . `
 
 2. On successful execution of above command, it will create a docker image in your local which you can verify with the below command. It will list the set of images on your machine.
 
-  `docker images`
+`docker images`
 
-3. Run docker image locally on a container
+3. [Run Docker](https://docs.docker.com/engine/reference/commandline/run/) image locally on a container with a name for the container.
 
-4. Verify if the container is up
+**Example** : `docker run -p 8080:8080 -t vinodjayachandran/spring-boot-docker:1.0 --name=MyTestContainer`
 
-5. Push the docker image to docker hub
+4. Verify if the container is up with either one of the below commands. Your image will be listed with status as up along with container id. Without the option **--all** it will list only running containers
 
-6. Build and push from Git master branch
+**Example**
+
+`$ docker container ls --all`
+
+5. Stop/Start the container with container id retrieved from Step 4. After stopping the container you verify again with commands from Step 4
+
+**Example** 
+
+`docker stop {CONTAINER ID}`
+
+`docker start {CONTAINER ID}`
+
+6. Rename container
+
+`docker rename {EXISTING CONTAINER NAME OR ID} NEW_NAME`
+
+7. Delete container
+
+`docker rm {EXISTING CONTAINER NAME OR ID}`
+
+8. [Remove one or more images](https://docs.docker.com/engine/reference/commandline/rmi/)
+
+9. Push the docker image to docker hub
+
+10. Build and push from Git master branch
