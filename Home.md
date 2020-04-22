@@ -44,6 +44,14 @@
 
 8. [Remove one or more images](https://docs.docker.com/engine/reference/commandline/rmi/)
 
-9. Push the docker image to docker hub
+9. Push the docker image to docker hub/registry
+
+   [Login to Docker Hub/Registry](https://docs.docker.com/engine/reference/commandline/login/)
+
+           $ docker login --username={userName} --password={pwd}
+   Providing password directly on CLI isn't recommended. From a security perspective, we can have the password stored in a file and [provided at run time through stdin](https://docs.docker.com/engine/reference/commandline/login/#provide-a-password-using-stdin)
+
+      [Push the image to docker hub](https://docs.docker.com/engine/reference/commandline/push/)
+
 
 10. Build and push from Git master branch
