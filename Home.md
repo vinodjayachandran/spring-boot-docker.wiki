@@ -54,4 +54,4 @@
       [Push the image to docker hub](https://docs.docker.com/engine/reference/commandline/push/)
 
 
-10. [Automatic Build and push from Git using DockerHub](https://docs.docker.com/docker-hub/builds/)
+10. [Configure automated builds from GitHub and BitBucket](https://docs.docker.com/docker-hub/builds/link-source/)
